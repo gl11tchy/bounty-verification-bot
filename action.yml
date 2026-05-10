@@ -1,0 +1,24 @@
+name: "RustChain Bounty Verification"
+description: "Verifies GitHub bounty claim comments and posts a human-reviewable result."
+author: "gl11tchy"
+
+inputs:
+  github-token:
+    description: "Token used to read GitHub profile data and post verification comments."
+    required: true
+  rustchain-node-url:
+    description: "RustChain node base URL."
+    required: false
+    default: "https://50.28.86.131"
+  config-path:
+    description: "Optional JSON file with payout rates and verification settings."
+    required: false
+    default: ".github/bounty-rules.json"
+  dry-run:
+    description: "Print the verification report without posting a comment."
+    required: false
+    default: "false"
+
+runs:
+  using: "node20"
+  main: "src/index.js"

@@ -1,0 +1,17 @@
+{
+  "targetOwner": "Scottcjn",
+  "followRewardRtc": 1,
+  "starRewardRtc": 1,
+  "maxStarRewardRtc": 50,
+  "walletRewardRtc": 0,
+  "articleLiveRewardRtc": 0,
+  "minimumArticleWords": 500,
+  "duplicateLookbackComments": 100,
+  "claimKeywords": [
+    "claim",
+    "claiming",
+    "wallet:",
+    "stars:",
+    "github:"
+  ]
+}
